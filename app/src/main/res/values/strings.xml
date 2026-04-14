@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Conversion</string>
+    <string name="entrer_temp_rature">Entrer température</string>
+    <string name="celsius_fahrenheit">Celsius → Fahrenheit</string>
+    <string name="fahrenheit_celsius">Fahrenheit → Celsius</string>
+    <string name="convertir">Convertir</string>
+    <string name="r_sultat">Résultat</string>
+    <string name="entrer_une_valeur">Entrer une valeur</string>
+    <string name="dinar_euro">Dinar → Euro</string>
+    <string name="euro_dinar">Euro → Dinar</string>
+    <string name="option_suppl_mentaire">Option supplémentaire</string>
+    <string name="convertir1">Convertir</string>
+    <string name="r_sultat1">Résultat</string>
+    <string name="res">Résultat</string>
+    <string name="convertir2">Convertir</string>
+    <string name="fahrenheit_celsius1">Fahrenheit → Celsius</string>
+    <string name="celsius_fahrenheit1">Celsius → Fahrenheit</string>
+    <string name="entrer_temp_rature1">Entrer température</string>
+</resources>

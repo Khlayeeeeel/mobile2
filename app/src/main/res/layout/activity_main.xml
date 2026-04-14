@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Champ de saisie -->
+    <EditText
+        android:id="@+id/edit_float"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints=""
+        android:hint="@string/entrer_une_valeur"
+        android:inputType="numberDecimal" />
+
+    <!-- Groupe de RadioButtons -->
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="20dp">
+
+        <RadioButton
+            android:id="@+id/radio_dinar_euro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/dinar_euro" />
+
+        <RadioButton
+            android:id="@+id/radio_euro_dinar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/euro_dinar" />
+    </RadioGroup>
+
+    <!-- CheckBox (optionnel) -->
+    <CheckBox
+        android:id="@+id/check_option"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/option_suppl_mentaire"
+        android:layout_marginTop="10dp"/>
+
+    <!-- Bouton convertir -->
+    <Button
+        android:id="@+id/btnConvert"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/convertir1"
+        android:onClick="convertir"
+        android:layout_marginTop="20dp"/>
+
+    <!-- Résultat -->
+    <TextView
+        android:id="@+id/resultat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/r_sultat1"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main_temp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Input -->
+    <EditText
+        android:id="@+id/edit_temp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints=""
+        android:hint="@string/entrer_temp_rature1"
+        android:inputType="numberDecimal"/>
+
+    <!-- Radios -->
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp">
+
+        <RadioButton
+            android:id="@+id/radio_c_to_f"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/celsius_fahrenheit1"/>
+
+        <RadioButton
+            android:id="@+id/radio_f_to_c"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/fahrenheit_celsius1"/>
+    </RadioGroup>
+
+    <!-- Bouton -->
+    <Button
+        android:id="@+id/btnConvertTemp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/convertir2"
+        android:onClick="convertirTemp"
+        android:layout_marginTop="20dp"/>
+
+    <!-- Résultat -->
+    <TextView
+        android:id="@+id/result_temp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/res"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>
